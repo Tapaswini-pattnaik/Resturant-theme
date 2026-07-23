@@ -1,13 +1,15 @@
-import React from 'react'
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import WhyChoose from "./components/WhyChoose";
 
 function App() {
   return (
-    <div className='text-red-600'>App
-    
-     now changes
-     
-    </div>
-  )
+    <>
+      <Navbar />
+      <Hero />
+      <WhyChoose />
+    </>
+  );
 }
 
-export default App
+export default App;
